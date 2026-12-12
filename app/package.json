@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolDeadByDaylight": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "mmwh-650b"
+}
+# bpws52
