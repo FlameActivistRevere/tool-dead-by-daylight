@@ -1,0 +1,17 @@
+{
+  "build": "bq2x-b0c8b8",
+  "stack": [
+    "go",
+    "php",
+    "bash",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 226,
+  "rev": "xnhu-2c55"
+}
+# htc9cg
