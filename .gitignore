@@ -1,0 +1,9 @@
+# bq2x-b0c8b8
+*.log
+vendor/
+composer.lock
+*.out
+Thumbs.db
+.idea/
+# az3y-6479
+# 56ubbe
